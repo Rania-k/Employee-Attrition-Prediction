@@ -1,0 +1,6 @@
+Model,CV ROC-AUC,CV PR-AUC,Threshold,Test ROC-AUC,Test PR-AUC,Test Recall,Test Precision,Test F1,Test Accuracy
+Logistic Regression,0.841 ± 0.026,0.653 ± 0.061,0.34,0.815,0.579,0.447,0.538,0.488,0.85
+Logistic Regression (balanced),0.833 ± 0.026,0.626 ± 0.071,0.77,0.807,0.56,0.383,0.6,0.468,0.861
+Random Forest (balanced),0.807 ± 0.029,0.562 ± 0.076,0.29,0.784,0.418,0.681,0.395,0.5,0.782
+XGBoost,0.814 ± 0.023,0.610 ± 0.060,0.54,0.775,0.504,0.426,0.435,0.43,0.82
+"Original notebook setup (LR, threshold 0.5)",,,0.5,0.815,0.579,0.34,0.696,0.457,0.871
